@@ -794,7 +794,7 @@
  *============================================================================*/
 
 /** Logging */
-#define LV_USE_LOG 0
+#define LV_USE_LOG 1
 
 #if LV_USE_LOG
 /** Default log verbosity
@@ -809,7 +809,7 @@
 #define LV_LOG_LEVEL LV_LOG_LEVEL_WARN
 
 /** If not set, the user needs to register a callback with lv_log_register_print_cb(). */
-#define LV_LOG_PRINTF 0
+#define LV_LOG_PRINTF 1
 
 /** Add a timestamp to each log */
 #define LV_LOG_USE_TIMESTAMP 1

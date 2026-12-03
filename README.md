@@ -19,3 +19,9 @@ mkdir build && cd build
 
 ```bash
 cmake .. && make -j20
+```
+
+## 编译和执行脚本:
+```bash
+python3 ./build_and_run.py
+```
